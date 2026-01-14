@@ -39,24 +39,30 @@ It supports secure authentication, expense tracking, search functionality, and M
 
 
 🚀 Features
+
 ✅ User Authentication
 
 Register and log in securely using session-based authentication.
 Logout functionality with session invalidation.
+
 ✅ Expense Management
 
 Add, edit, delete, and view expenses.
 Auto-set date of entry.
 Linked to the logged-in user using userEmail.
+
 ✅ Search Functionality
 
 Filter expenses dynamically by description.
+
 ✅ JSP Frontend
 
 Simple and responsive UI built using JSP + JSTL.
+
 ✅ MySQL Database Integration
 
 Uses Spring Data JPA for seamless ORM operations.
+
 ✅ Spring Boot Powered
 
 Modular MVC architecture for clarity and maintainability.
