@@ -1,6 +1,42 @@
-Expense-Advisor
-Expense Advisor is a Spring Boot web application that helps users manage their daily expenses with an easy-to-use interface.
-It supports user registration, login, expense tracking, editing, deleting, and searching — all stored securely in a MySQL database.
+# 💰 Expense-Advisor
+
+Expense-Advisor is a Spring Boot web application that helps users manage their daily expenses with an easy-to-use interface.  
+It supports secure authentication, expense tracking, search functionality, and MySQL database integration.
+
+---
+
+## 🚀 Features
+
+### 🔐 User Authentication
+- User registration and login
+- Session-based authentication
+- Secure logout with session invalidation
+
+### 💵 Expense Management
+- Add, edit, delete, and view expenses
+- Expense date is auto-set
+- Expenses linked to logged-in user via `userEmail`
+
+### 🔍 Search Functionality
+- Search expenses by description keyword
+
+### 🖥️ JSP Frontend
+- Simple and responsive UI
+- Built using JSP & JSTL
+
+### 🗄️ Database Integration
+- MySQL database
+- Spring Data JPA for ORM
+
+### ⚙️ Spring Boot Powered
+- Clean MVC architecture
+- Easy to maintain and scale
+
+---
+
+## 🧩 Project Structure
+
+
 
 🚀 Features
 ✅ User Authentication
