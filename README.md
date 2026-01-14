@@ -66,17 +66,50 @@ Uses Spring Data JPA for seamless ORM operations.
 ✅ Spring Boot Powered
 
 Modular MVC architecture for clarity and maintainability.
+
 🧩 Project Structure
-ExpenseAdvisor/ ├── src/main/java/com/ayush/ExpenseAdvisor/ │ ├── ExpenseAdvisorApplication.java # Main Spring Boot application │ ├── controller/ │ │ ├── AuthController.java # Handles login, registration & logout │ │ └── ExpenseController.java # Handles expense operations │ ├── model/ │ │ ├── Expense.java # Entity for user expenses │ │ └── User.java # Entity for users │ ├── repository/ │ │ ├── ExpenseRepository.java │ │ └── UserRepository.java │ └── service/ │ ├── ExpenseService.java │ └── UserService.java │ ├── src/main/resources/ │ ├── application.properties # Database & server config │ └── static/ # CSS/JS (if any) │ ├── src/main/webapp/WEB-INF/jsp/ # JSP Views (login, register, viewExpenses, etc.) │ ├── pom.xml # Maven dependencies └── README.md
+
+ExpenseAdvisor/
+│
+├── src/main/java/com/ayush/ExpenseAdvisor/
+│ ├── ExpenseAdvisorApplication.java
+│ ├── controller/
+│ │ ├── AuthController.java
+│ │ └── ExpenseController.java
+│ ├── model/
+│ │ ├── Expense.java
+│ │ └── User.java
+│ ├── repository/
+│ │ ├── ExpenseRepository.java
+│ │ └── UserRepository.java
+│ └── service/
+│ ├── ExpenseService.java
+│ └── UserService.java
+│
+├── src/main/resources/
+│ ├── application.properties
+│ └── static/
+│
+├── src/main/webapp/WEB-INF/jsp/
+│ └── *.jsp
+│
+├── pom.xml
+└── README.md
 
 ⚙️ Tech Stack
 
 Backend    - Spring Boot 3.5.7, Spring MVC, Spring Data JPA
+
 Frontend   - JSP, JSTL
+
 Database   - MySQL 8+
+
 Build Tool - Maven
+
 Language	 - Java 17
+
 Server	   - Embedded Tomcat (Spring Boot Starter Web)
+
 
 🛠️ Setup & Installation
 
@@ -138,32 +171,24 @@ Search expenses → /expenses/search?keyword=<text>
 
 🧱 Database Tables
 
-users
+Users Table
 
-Column	Type	Description
+| Column   | Type    | Description   |
+| -------- | ------- | ------------- |
+| id       | BIGINT  | Primary Key   |
+| name     | VARCHAR | User name     |
+| email    | VARCHAR | Unique        |
+| password | VARCHAR | User password |
 
-id	BIGINT (PK)	Auto-generated
+Expense Table
 
-name	VARCHAR	User’s full name
-
-email	VARCHAR (Unique)	Login email
-
-password	VARCHAR	Plain text password (hashing can be added later)
-
-expense
-
-Column	Type	Description
-
-id	BIGINT (PK)	Auto-generated
-
-description	VARCHAR	Expense details
-
-amount	DOUBLE	Expense amount
-
-date	DATE	Auto-set to current date
-
-user_email	VARCHAR	Foreign key link to user
-
+| Column      | Type    | Description     |
+| ----------- | ------- | --------------- |
+| id          | BIGINT  | Primary Key     |
+| description | VARCHAR | Expense details |
+| amount      | DOUBLE  | Expense amount  |
+| date        | DATE    | Auto-set        |
+| user_email  | VARCHAR | Linked to user  |
 
 🧩 Future Enhancements
 
